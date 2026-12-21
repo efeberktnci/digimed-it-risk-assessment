@@ -10,8 +10,8 @@ Final assignment for my IT Risk Management course: a full risk-management progra
 
 | File | What it is |
 |---|---|
-| [Executive report](digimed-executive-report.pdf) | 21 pages: the full analysis, with the risk register and templates in the appendices |
-| [Board presentation](digimed-board-presentation.pdf) | 12 slides: the main findings and the decisions the board has to make |
+| [Executive report](https://efeberktnci.github.io/digimed-it-risk-assessment/digimed-executive-report.pdf) | 21 pages: the full analysis, with the risk register and templates in the appendices |
+| [Board presentation](https://efeberktnci.github.io/digimed-it-risk-assessment/digimed-board-presentation.pdf) | 12 slides: the main findings and the decisions the board has to make |
 
 ## What is inside
 
